@@ -66,10 +66,10 @@ Legend: `[x]` complete, `[~]` materially covered but still time-sensitive, `[ ]`
 - [x] GitHub Actions validation workflow.
 - [x] `.gitignore` and clean repository layout.
 - [x] Run validation and tests locally.
-- [ ] Initialize Git, inspect the exact diff, and commit intentionally.
-- [ ] Create the public GitHub repository and push `main`.
-- [ ] Verify README rendering, image visibility, default branch, license detection, and clean clone access.
-- [ ] Add repository description and topics.
+- [x] Initialize Git, inspect the exact diff, and commit intentionally.
+- [x] Create the public GitHub repository and push `main`.
+- [x] Verify public repository reachability, image reachability, default branch, license detection, and published skill contents.
+- [x] Add repository description and topics.
 
 ## Installation
 
