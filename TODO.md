@@ -12,7 +12,25 @@ Legend: `[x]` complete, `[~]` materially covered but still time-sensitive, `[ ]`
 - [x] Observe the external-resource/select behavior of tutorial and Marketplace cards.
 - [x] Capture the displayed editor beta version for provenance (`0.8.5165` on 2026-07-17).
 - [x] Produce a privacy-sanitized learning-catalog image for the repository.
+- [x] Inspect the full first-party Quick Start video chapter map and project-file link in the logged-in browser.
 - [ ] Re-run the live catalog survey when Rive changes the learning cards or editor navigation.
+
+## Real showcase artifact
+
+- [x] Define screenshot acceptance criteria: real Rive work, visible editor evidence, no account details, honest claim boundary.
+- [x] Create the dedicated `Orbit Control - Skill Showcase` Rive file.
+- [x] Create and name the `OrbitControl` artboard at `220 x 460`.
+- [x] Author the telemetry composition with native Rive rectangles and ellipses.
+- [x] Name the runtime-relevant `EnergyCore` and `OrbitalCore` objects.
+- [x] Create the `pulse-loop` timeline.
+- [x] Key `EnergyCore` scale at frames 0/20/40 as 100%/112%/100%.
+- [x] Set the timeline to loop and verify the frame-20 pose.
+- [x] Capture a privacy-safe editor screenshot that proves stage, hierarchy, timeline, playhead, and keyed object.
+- [x] Replace the repository hero with the real editor-authored screenshot.
+- [x] Preserve the original SVG concept and document that its browser upload was not verified.
+- [x] Add a worked case study with failure recovery and evidence boundaries.
+- [ ] Wire `pulse-loop` into a named state machine and test state-machine playback.
+- [ ] Add View Model data, listener, semantic action, responsive Layout, reduced-motion behavior, and runtime integration in a future full capstone.
 
 ## Tutorial curriculum coverage
 
@@ -53,7 +71,8 @@ Legend: `[x]` complete, `[~]` materially covered but still time-sensitive, `[ ]`
 - [x] Add current official-source routing for volatile facts.
 - [x] Generate `agents/openai.yaml` with a `$rive-app` default prompt.
 - [x] Run canonical `quick_validate.py` after final edits.
-- [ ] Run independent forward tests and iterate on failures.
+- [x] Run an independent browser-authored forward task and iterate on observed failures.
+- [x] Document canvas file-chooser failure recovery, focus-safe playhead editing, and screenshot evidence calibration.
 
 ## Repository quality
 
@@ -82,5 +101,5 @@ Legend: `[x]` complete, `[~]` materially covered but still time-sensitive, `[ ]`
 - [ ] Review official docs monthly or after significant Rive releases.
 - [ ] Add regression prompts from real failures without bloating core context.
 - [ ] Update runtime references when APIs or renderer defaults change.
-- [ ] Re-capture the repository screenshot if the learning catalog changes materially.
+- [ ] Re-capture the showcase screenshot when the artifact gains state-machine, data-binding, or runtime evidence.
 - [ ] Keep legacy input/event guidance clearly separated from preferred View Model/data-binding patterns.

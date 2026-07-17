@@ -59,6 +59,19 @@ The web editor may expose only a small accessibility tree because major UI regio
 
 When a file is complex, use search, hierarchy selection, the dependency graph, and stable names rather than visual clicking through nested shapes.
 
+### Import and upload recovery
+
+The canvas **Assets > + > Upload** command can open a native file picker without exposing a browser file-chooser event. Treat a missing chooser as an unverified import, not a successful upload.
+
+1. Arm the browser file-chooser listener before activating **Upload**.
+2. After choosing a file, require a visible asset row, import toast, or new hierarchy content.
+3. If no chooser event arrives, stop after one fresh visual check. Do not repeat blind coordinate clicks.
+4. If the imported asset is optional, author the required geometry with native Rive paths and procedural shapes.
+5. If exact external artwork is essential, ask the user to complete the native picker, then resume from a visible asset-row check.
+6. Record whether the result was imported or recreated. Do not claim editable imported layers when the fallback was native authoring.
+
+For browser-authored procedural shapes, open the Pen-tool dropdown when the direct `R`/`O` shortcuts do not change tools. Verify the new hierarchy row before styling. Color hex fields and corner-radius fields are reliable evidence only after the canvas visibly updates.
+
 ## High-value shortcuts
 
 These are current editor defaults; open **Editor > Show Shortcuts** to verify or search the live mapping.
@@ -103,5 +116,6 @@ Before leaving the editor:
 - Check hierarchy for unintended duplicates, hidden objects, or orphaned elements.
 - Record the exact names needed by runtime code.
 - Capture a clean screenshot without account details if evidence is needed.
+- Prefer a screenshot that simultaneously shows the artwork and the relevant hierarchy, timeline, state machine, or data panel when the goal is to prove real editor work.
 
 Official anchors: [interface overview](https://rive.app/docs/editor/interface-overview/overview), [keyboard shortcuts](https://rive.app/docs/editor/keyboard-shortcuts), [revision history](https://rive.app/docs/editor/fundamentals/revision-history), [Rive MCP](https://rive.app/docs/editor/ai/mcp).

@@ -28,6 +28,19 @@ Practice:
 
 Verification: reload the file and demonstrate a deterministic default state, one interaction, and a clean hierarchy without generic names.
 
+The first-party [82-minute interactive-menu tutorial](https://www.youtube.com/watch?v=wnwA0izJo4E), published on 2026-01-08, follows this observed chapter sequence: editor, asset import, layouts, Pen tool, nested components, more layouts, View Model properties, state machine, data binding, instances, lists, item state-machine logic, listeners, audio events, list index, and list-index-driven state-machine logic. Treat it as a compressed advanced build-along, not as proof that a beginner has mastered each subsystem.
+
+Use these checkpoints while watching:
+
+| Chapter group | Pause and verify |
+| --- | --- |
+| Editor, import, Pen | Stable artboard and component names; imported asset visible in Assets and hierarchy |
+| Layouts, nested components | Small/large resize plus nested-instance ownership |
+| View Models, binding, instances | Types, defaults, instance assignment, and one observable value change |
+| Lists and item logic | Insert/remove/reorder plus instance-local state |
+| Listeners and audio | Pointer action, equivalent semantic action, and deliberate audio trigger |
+| List index and final logic | First/middle/last boundary behavior and rapid repeated selection |
+
 ## 2. Scripting
 
 Goal: combine Luau code, design, data, and animation.
@@ -168,6 +181,8 @@ Build one production-shaped responsive control, card, onboarding step, game HUD,
 - exported `.riv` integrated in one real runtime;
 - measured file size and low-end/device validation;
 - a named revision and complete handoff contract.
+
+For browser-only practice, a partial capstone is acceptable only when its boundary is explicit. A visually complete editor artifact plus a keyed timeline is **editor evidence**, not state-machine, data-binding, accessibility, export, or runtime evidence. See [the Orbit Control case study](case-study-orbit-control.md) for an example of this distinction.
 
 ## Completion rubric
 
