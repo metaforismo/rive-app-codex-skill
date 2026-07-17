@@ -13,7 +13,13 @@ The skill was built from a live, authenticated exploration of Rive's in-editor l
 
 `Orbit Control - Skill Showcase` is a native Rive editor file created while following this skill. Its `OrbitControl` artboard contains a telemetry control built from Rive rectangles and ellipses. The named `EnergyCore` is keyed at 100%, 112%, and 100% scale on frames 0, 20, and 40 of the looping `pulse-loop` timeline.
 
-The screenshot deliberately retains editor context: it proves the finished stage visual, named hierarchy objects, active timeline, loop mode, frame-20 playhead, and keyed object row. It does **not** claim runtime, state-machine, data-binding, responsive-layout, accessibility, or performance verification. The full build record and recovery notes are in [`case-study-orbit-control.md`](skills/rive-app/references/case-study-orbit-control.md). The original SVG concept is preserved at [`assets/showcase/orbit-control-source.svg`](assets/showcase/orbit-control-source.svg), although the editor artifact was recreated with native shapes after browser upload could not be verified.
+The hero deliberately retains editor context: it proves the finished stage visual, named hierarchy objects, active timeline, loop mode, frame-20 playhead, and keyed object row. A second evidence capture proves that the default state machine enters a state whose Inspector targets `pulse-loop`; a third shows the `OrbitControlVM.active` Boolean in the bound `Instance 1` schema.
+
+![Default state machine connected to the pulse-loop timeline](assets/rive-skill-showcase-interaction.jpg)
+
+![OrbitControlVM with the active Boolean property](assets/rive-skill-showcase-data.jpg)
+
+These captures do **not** claim a listener, semantic action, responsive layout, runtime integration, accessibility, or performance verification. The full build record and recovery notes are in [`case-study-orbit-control.md`](skills/rive-app/references/case-study-orbit-control.md). The original SVG concept is preserved at [`assets/showcase/orbit-control-source.svg`](assets/showcase/orbit-control-source.svg), although the editor artifact was recreated with native shapes after browser upload could not be verified.
 
 ## What it covers
 

@@ -29,8 +29,11 @@ Legend: `[x]` complete, `[~]` materially covered but still time-sensitive, `[ ]`
 - [x] Replace the repository hero with the real editor-authored screenshot.
 - [x] Preserve the original SVG concept and document that its browser upload was not verified.
 - [x] Add a worked case study with failure recovery and evidence boundaries.
-- [ ] Wire `pulse-loop` into a named state machine and test state-machine playback.
-- [ ] Add View Model data, listener, semantic action, responsive Layout, reduced-motion behavior, and runtime integration in a future full capstone.
+- [x] Verify the default state machine entry is wired to a `pulse-loop` state targeting the `pulse-loop` timeline.
+- [x] Test state-machine playback and capture the active preview state.
+- [x] Add the `OrbitControlVM` View Model with an `active` Boolean property and bound `Instance 1`.
+- [ ] Rename the default `State Machine 1` when a focus-safe editor rename path is confirmed.
+- [ ] Add a listener, semantic action, responsive Layout, reduced-motion behavior, and runtime integration in a future full capstone.
 
 ## Tutorial curriculum coverage
 
@@ -101,5 +104,6 @@ Legend: `[x]` complete, `[~]` materially covered but still time-sensitive, `[ ]`
 - [ ] Review official docs monthly or after significant Rive releases.
 - [ ] Add regression prompts from real failures without bloating core context.
 - [ ] Update runtime references when APIs or renderer defaults change.
-- [ ] Re-capture the showcase screenshot when the artifact gains state-machine, data-binding, or runtime evidence.
+- [x] Re-capture the showcase after adding state-machine and View Model evidence.
+- [ ] Re-capture again when the artifact gains listener, responsive-layout, or runtime evidence.
 - [ ] Keep legacy input/event guidance clearly separated from preferred View Model/data-binding patterns.
