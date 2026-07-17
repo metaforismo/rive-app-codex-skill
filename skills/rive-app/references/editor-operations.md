@@ -57,6 +57,10 @@ The web editor may expose only a small accessibility tree because major UI regio
 7. Keep pointer operations away from account, billing, sharing, delete, and publish controls unless the request explicitly includes them.
 8. If the browser disconnects, reconnect through the Browser skill. Do not inspect credentials or session storage.
 
+For state-machine evidence, raise the graph zoom until nodes and connections are unambiguous, select the state node, and require the Inspector to show its exact Timeline, blend type, and speed. Test preview separately: the global control must visibly change to Pause and the active state must be highlighted. A graph connection alone is not playback evidence.
+
+For View Model authoring, select the model row before using its add-property menu, then select the new property row before renaming it. Verify the model name, instance, property type, and default in the Data panel or Inspector; do not infer a binding or listener merely because the property exists.
+
 When a file is complex, use search, hierarchy selection, the dependency graph, and stable names rather than visual clicking through nested shapes.
 
 ### Import and upload recovery
