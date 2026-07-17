@@ -169,4 +169,6 @@ Accept evidence only from the relevant layer:
 
 State what was not tested. Never equate a clean export with a working integration.
 
+For repository screenshots, preserve enough editor context to substantiate the claim. A clean artboard crop proves appearance; an editor capture that also shows named hierarchy items and the active timeline proves more about authorship and keying. Neither proves an exported runtime, semantics, data binding, or performance. Avoid account menus, invite dialogs, workspace members, and private project lists.
+
 Official anchors: [best practices](https://rive.app/docs/getting-started/best-practices), [semantics](https://rive.app/docs/editor/accessibility/semantics), [reduced motion](https://rive.app/docs/editor/accessibility/reduced-motion), [feature support](https://rive.app/docs/feature-support).

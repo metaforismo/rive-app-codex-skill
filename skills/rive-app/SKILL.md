@@ -20,6 +20,7 @@ Read only the references required for the task:
 - Implement React Native, Flutter, Apple, Android, Unity, Unreal, or C++: also read [runtimes-native-game.md](references/runtimes-native-game.md).
 - Audit accessibility, performance, correctness, or release readiness: read [quality-and-troubleshooting.md](references/quality-and-troubleshooting.md).
 - Learn or teach Rive systematically: read [tutorial-curriculum.md](references/tutorial-curriculum.md).
+- Follow a concrete browser-authored example or calibrate evidence claims: read [case-study-orbit-control.md](references/case-study-orbit-control.md).
 - Verify a volatile fact or find the canonical page: read [official-sources.md](references/official-sources.md).
 
 For broad creation requests, read the first six references. For a narrow request, do not load unrelated references.

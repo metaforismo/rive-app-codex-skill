@@ -1,0 +1,83 @@
+<svg width="220" height="460" viewBox="0 0 220 460" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="18" y1="0" x2="207" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111729"/>
+      <stop offset="0.52" stop-color="#080B14"/>
+      <stop offset="1" stop-color="#111329"/>
+    </linearGradient>
+    <linearGradient id="orb" x1="69" y1="132" x2="164" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69F4FF"/>
+      <stop offset="0.48" stop-color="#7A65FF"/>
+      <stop offset="1" stop-color="#FF4FD8"/>
+    </linearGradient>
+    <linearGradient id="progress" x1="30" y1="0" x2="190" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#69F4FF"/>
+      <stop offset="1" stop-color="#A86BFF"/>
+    </linearGradient>
+  </defs>
+
+  <g id="Background">
+    <rect width="220" height="460" rx="22" fill="url(#bg)"/>
+    <circle cx="178" cy="72" r="83" fill="#684BFF" fill-opacity="0.09"/>
+    <circle cx="25" cy="270" r="69" fill="#31E9E0" fill-opacity="0.055"/>
+    <path d="M0 341C61 309 105 345 220 302V460H0V341Z" fill="#141832" fill-opacity="0.52"/>
+  </g>
+
+  <g id="Header">
+    <rect x="20" y="19" width="88" height="22" rx="11" fill="#17283B" stroke="#69F4FF" stroke-opacity="0.38"/>
+    <circle cx="33" cy="30" r="3" fill="#69F4FF"/>
+    <text x="43" y="33.5" fill="#BDF8FF" font-family="Arial, sans-serif" font-size="7" font-weight="700" letter-spacing="1.1">SYSTEM LIVE</text>
+    <circle cx="188" cy="30" r="11" fill="#171B30" stroke="#4D5875"/>
+    <path d="M184 30H192M188 26V34" stroke="#A6B2D0" stroke-width="1.4" stroke-linecap="round"/>
+    <text x="20" y="69" fill="#F7F8FF" font-family="Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="-0.7">ORBIT</text>
+    <text x="20" y="91" fill="#8D98B8" font-family="Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.7">CONTROL</text>
+    <text x="20" y="110" fill="#697491" font-family="Arial, sans-serif" font-size="7" letter-spacing="0.4">INTERACTIVE TELEMETRY MODULE</text>
+  </g>
+
+  <g id="OrbitSystem">
+    <circle cx="110" cy="202" r="76" stroke="#7B88AB" stroke-opacity="0.13"/>
+    <circle cx="110" cy="202" r="59" stroke="#69F4FF" stroke-opacity="0.18" stroke-dasharray="2 6"/>
+    <ellipse cx="110" cy="202" rx="78" ry="33" transform="rotate(-19 110 202)" stroke="#6D7CA1" stroke-opacity="0.28"/>
+    <ellipse cx="110" cy="202" rx="72" ry="29" transform="rotate(31 110 202)" stroke="#B079FF" stroke-opacity="0.18"/>
+    <circle cx="110" cy="202" r="44" fill="#17213A" stroke="#7D8CAA" stroke-opacity="0.36"/>
+    <circle cx="110" cy="202" r="34" fill="url(#orb)" fill-opacity="0.92"/>
+    <circle cx="97" cy="189" r="11" fill="#D6FCFF" fill-opacity="0.24"/>
+    <circle cx="110" cy="202" r="22" stroke="#F7FFFF" stroke-opacity="0.18"/>
+    <circle cx="169" cy="169" r="7" fill="#0B0F1B" stroke="#69F4FF" stroke-width="2"/>
+    <circle cx="169" cy="169" r="2" fill="#E8FFFF"/>
+    <circle cx="52" cy="229" r="4" fill="#FF59D4"/>
+    <path d="M32 202H51M169 202H188" stroke="#60708E" stroke-opacity="0.3"/>
+    <path d="M110 124V139M110 265V280" stroke="#60708E" stroke-opacity="0.3"/>
+    <text x="92" y="198" fill="#F9FBFF" font-family="Arial, sans-serif" font-size="8" font-weight="700" letter-spacing="1.3">ONLINE</text>
+    <text x="91" y="215" fill="#E5E9FF" font-family="Arial, sans-serif" font-size="16" font-weight="800">98.4</text>
+    <text x="120" y="215" fill="#A6B2D0" font-family="Arial, sans-serif" font-size="6">%</text>
+  </g>
+
+  <g id="TelemetryCard">
+    <rect x="16" y="297" width="188" height="137" rx="18" fill="#14192B" stroke="#65708E" stroke-opacity="0.35"/>
+    <text x="30" y="320" fill="#F5F7FF" font-family="Arial, sans-serif" font-size="9" font-weight="700" letter-spacing="0.8">MISSION TELEMETRY</text>
+    <text x="171" y="320" fill="#69F4FF" font-family="Arial, sans-serif" font-size="7" font-weight="700">LIVE</text>
+    <rect x="30" y="333" width="160" height="5" rx="2.5" fill="#252B42"/>
+    <rect x="30" y="333" width="133" height="5" rx="2.5" fill="url(#progress)"/>
+    <circle cx="163" cy="335.5" r="4" fill="#B6FBFF"/>
+    <text x="30" y="357" fill="#6F7B9A" font-family="Arial, sans-serif" font-size="6" font-weight="700" letter-spacing="0.8">SIGNAL</text>
+    <text x="30" y="374" fill="#F7F8FF" font-family="Arial, sans-serif" font-size="13" font-weight="700">-42 dB</text>
+    <text x="94" y="357" fill="#6F7B9A" font-family="Arial, sans-serif" font-size="6" font-weight="700" letter-spacing="0.8">VELOCITY</text>
+    <text x="94" y="374" fill="#F7F8FF" font-family="Arial, sans-serif" font-size="13" font-weight="700">7.8 km/s</text>
+    <text x="164" y="357" fill="#6F7B9A" font-family="Arial, sans-serif" font-size="6" font-weight="700" letter-spacing="0.8">ETA</text>
+    <text x="164" y="374" fill="#F7F8FF" font-family="Arial, sans-serif" font-size="13" font-weight="700">04:18</text>
+    <rect x="30" y="391" width="47" height="25" rx="12.5" fill="#1B3441" stroke="#69F4FF" stroke-opacity="0.35"/>
+    <circle cx="42" cy="403.5" r="3" fill="#69F4FF"/>
+    <text x="51" y="406" fill="#C9FAFF" font-family="Arial, sans-serif" font-size="6.5" font-weight="700">TRACK</text>
+    <rect x="85" y="391" width="50" height="25" rx="12.5" fill="#211E3F" stroke="#A86BFF" stroke-opacity="0.42"/>
+    <circle cx="97" cy="403.5" r="3" fill="#A86BFF"/>
+    <text x="106" y="406" fill="#E0D6FF" font-family="Arial, sans-serif" font-size="6.5" font-weight="700">SYNC</text>
+    <rect x="143" y="391" width="47" height="25" rx="12.5" fill="#351D38" stroke="#FF59D4" stroke-opacity="0.4"/>
+    <circle cx="155" cy="403.5" r="3" fill="#FF59D4"/>
+    <text x="164" y="406" fill="#FFD5F4" font-family="Arial, sans-serif" font-size="6.5" font-weight="700">PULSE</text>
+  </g>
+
+  <g id="Footer">
+    <text x="20" y="449" fill="#56617D" font-family="Arial, sans-serif" font-size="6" font-weight="700" letter-spacing="1">RIVE SKILL SHOWCASE • 2026</text>
+  </g>
+</svg>

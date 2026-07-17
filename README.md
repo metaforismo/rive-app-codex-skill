@@ -2,12 +2,18 @@
 
 A production-oriented Codex skill for designing, animating, scripting, integrating, automating, and auditing interactive [Rive](https://rive.app/) experiences.
 
-![Rive's in-editor learning catalog](assets/rive-learning-catalog.png)
+![Orbit Control authored in the Rive editor with the pulse-loop timeline visible](assets/rive-skill-showcase-editor.jpg)
 
 The skill was built from a live, authenticated exploration of Rive's in-editor learning catalog plus a structured review of the [official Rive documentation index](https://rive.app/docs/llms.txt). It is intentionally broader than a tutorial prompt: it preserves the designer-developer contract, routes to focused reference material, and requires real editor and runtime evidence before work is called complete.
 
 > [!NOTE]
-> This is an independent community project. It is not affiliated with, endorsed by, or maintained by Rive, Inc. Rive product names and artwork belong to their respective owners. The screenshot is a privacy-sanitized editorial view of the live learning catalog.
+> This is an independent community project. It is not affiliated with, endorsed by, or maintained by Rive, Inc. Rive product names and artwork belong to their respective owners. The screenshot shows an original editor artifact authored for this repository; account controls are not shown.
+
+## Real skill showcase
+
+`Orbit Control - Skill Showcase` is a native Rive editor file created while following this skill. Its `OrbitControl` artboard contains a telemetry control built from Rive rectangles and ellipses. The named `EnergyCore` is keyed at 100%, 112%, and 100% scale on frames 0, 20, and 40 of the looping `pulse-loop` timeline.
+
+The screenshot deliberately retains editor context: it proves the finished stage visual, named hierarchy objects, active timeline, loop mode, frame-20 playhead, and keyed object row. It does **not** claim runtime, state-machine, data-binding, responsive-layout, accessibility, or performance verification. The full build record and recovery notes are in [`case-study-orbit-control.md`](skills/rive-app/references/case-study-orbit-control.md). The original SVG concept is preserved at [`assets/showcase/orbit-control-source.svg`](assets/showcase/orbit-control-source.svg), although the editor artifact was recreated with native shapes after browser upload could not be verified.
 
 ## What it covers
 
@@ -98,6 +104,8 @@ Volatile information is intentionally routed to official sources rather than fro
 - editor UI, pricing, and export availability.
 
 See [`official-sources.md`](skills/rive-app/references/official-sources.md) for the primary-source map and [`TODO.md`](TODO.md) for the research/validation ledger.
+
+The earlier privacy-sanitized survey image remains available at [`assets/rive-learning-catalog.png`](assets/rive-learning-catalog.png). The repository hero now uses the real editor-authored showcase.
 
 ## Contributing
 

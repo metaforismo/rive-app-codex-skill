@@ -23,6 +23,8 @@ def main() -> int:
         ROOT / "LICENSE",
         ROOT / "TODO.md",
         ROOT / "assets" / "rive-learning-catalog.png",
+        ROOT / "assets" / "rive-skill-showcase-editor.jpg",
+        ROOT / "assets" / "showcase" / "orbit-control-source.svg",
         SKILL / "SKILL.md",
         SKILL / "agents" / "openai.yaml",
         SKILL / "scripts" / "create_runtime_contract.py",
